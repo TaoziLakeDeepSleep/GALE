@@ -1,3 +1,3 @@
-# [AAAI 2027] GALE: Collaborative Generalist Spatial and Lightweight Spectral Experts for Hyperspectral Anomaly Detection
+# [AAAI 2027] HADP: Hyperspectral Anomaly Detection with Prompts
 
 We will open-source the code in the near future.
